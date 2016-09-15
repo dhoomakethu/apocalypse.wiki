@@ -53,6 +53,8 @@ Apocalypse rely on docker network in which docker containers are running to iden
     $ ./doomsday start server --network some_other_network_name
 
 
+![server](https://github.com/dhoomakethu/apocalypse/blob/master/Screen%20Shot%202016-09-01%20at%2022.09.43.png)
+
 ### CLI
 In this mode , random chaos events are generated at a specified time interval against a service ,which could be chosen randomly or could be selected before hand.
 To start Twister in CLI mode with default values 
