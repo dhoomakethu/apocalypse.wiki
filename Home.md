@@ -31,6 +31,8 @@ These are the events which alters the state of the container as a whole , they I
 * Teminate → Stops and removes a running container
 
 ## Basic usage
+**The basic assumption is that the docker ecosystem is live and is brought up preferably using docker-compose. This way the service names are well defined and will be used as it is in docker-compose.yml file**
+
 Apocalypse can be used in two modes.
 1. Web server 
 2. CLI 
